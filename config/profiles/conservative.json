@@ -1,0 +1,5 @@
+{
+  "profile": "conservative",
+  "calibration": {"ear_factor": 0.75, "droop_delta_px": 10.0},
+  "gating": {"n_eye": 20, "n_droop": 15, "n_yawn": 25, "hold_s": 1.5}
+}

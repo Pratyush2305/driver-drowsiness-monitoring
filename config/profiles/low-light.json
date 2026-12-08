@@ -1,0 +1,5 @@
+{
+  "profile": "low-light",
+  "preprocessing": {"clahe": true, "clip_limit": 4.0, "tile_grid": [8, 8]},
+  "face_mesh": {"min_detection_confidence": 0.35, "min_tracking_confidence": 0.35}
+}

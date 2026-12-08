@@ -1,0 +1,56 @@
+{
+  "profile": "default",
+  "frame_width": 640,
+  "preprocessing": {
+    "clahe": true,
+    "clip_limit": 2.0,
+    "tile_grid": [8, 8]
+  },
+  "face_mesh": {
+    "max_num_faces": 1,
+    "refine_landmarks": false,
+    "min_detection_confidence": 0.5,
+    "min_tracking_confidence": 0.5
+  },
+  "landmarks": {
+    "left_eye": {"p1": 33, "p2": 159, "p3": 158, "p4": 133, "p5": 153, "p6": 145},
+    "right_eye": {"p1": 362, "p2": 386, "p3": 385, "p4": 263, "p5": 380, "p6": 374},
+    "mouth": {"upper": 13, "lower": 14, "left": 78, "right": 308},
+    "head": {"nose_tip": 1, "left_eye_inner": 133, "right_eye_inner": 362}
+  },
+  "calibration": {
+    "duration_s": 5.0,
+    "ear_factor": 0.80,
+    "droop_delta_px": 7.5,
+    "trim_fraction": 0.10,
+    "min_samples": 30
+  },
+  "thresholds": {
+    "mar_yawn": 0.65,
+    "fallback_ear": 0.22,
+    "fallback_droop_px": 70.0
+  },
+  "gating": {
+    "n_eye": 15,
+    "n_droop": 10,
+    "n_yawn": 20,
+    "hold_s": 1.0,
+    "nominal_fps": 30
+  },
+  "scoring": {
+    "weights": {"eye": 2, "head": 2, "yawn": 1},
+    "warning_score": 2,
+    "critical_score": 4
+  },
+  "alerts": {
+    "audio": false
+  },
+  "logging": {
+    "enabled": false,
+    "dir": "logs"
+  },
+  "session": {
+    "timeline_max_frames": 9000,
+    "max_sessions": 25
+  }
+}

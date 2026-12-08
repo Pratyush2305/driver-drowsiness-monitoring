@@ -1,0 +1,5 @@
+{
+  "profile": "sensitive",
+  "gating": {"n_eye": 12, "n_droop": 8, "n_yawn": 15},
+  "scoring": {"warning_score": 1}
+}
